@@ -12,7 +12,7 @@ description = "Ruby bindings for eikomatrix (the Eikomatrix Matrix Symbol Model)
 crate-type = ["cdylib"]
 
 [dependencies]
-magnus = "0.9"
+magnus = "0.9.5"
 # The Eikomatrix Matrix Symbol Model: the format-free 2-D matrix-symbol
 # super-model.
 eikomatrix = "0.1.1"
